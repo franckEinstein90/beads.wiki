@@ -1,0 +1,1 @@
+[Connects](Connect) have a red side and a blue side. [Bricks](Brick) can be attached to the blue side only. 
