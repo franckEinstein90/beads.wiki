@@ -1,3 +1,3 @@
-Unlike [atoms](Atom), _bricks_ don't encapsulate any computation. They do have a [signature](Signature), and can be used as the blue connection of a [connect](Connect)
+Unlike [atoms](Atom), _bricks_ are beads that don't encapsulate any computation. They do have a [signature](Signature), and can be used as the blue connection of a [connect](Connect)
 
 Bricks are shown as cubes in the program tree as cubes
