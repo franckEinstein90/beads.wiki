@@ -1,1 +1,1 @@
-Welcome to the plug wiki!
+[Beads]
