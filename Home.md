@@ -1,1 +1,1 @@
-<Bead>[Bead](Bead)
+[Bead](Beads)
