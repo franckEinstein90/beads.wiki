@@ -1,3 +1,3 @@
-A Brick is a bead that doesn't encapsulate any computation (unlike a contains a [signature](Signature)
+Unlike [atoms](Atom), _bricks_ don't encapsulate any computation. They do have a [signature](Signature), and can be used as the blue connection of a [connect](Connect)
 
-Bricks are shown as cubes in the program tree
+Bricks are shown as cubes in the program tree as cubes
