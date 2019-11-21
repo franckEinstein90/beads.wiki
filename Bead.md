@@ -3,7 +3,7 @@ Programs are composed of connected beads. A bead can be either:
 * An [Atom](Atom)
 * A [Binder](Binders)
 
-All beads have [Type Signatures](Type_Signature) - 
+All beads have a [Type Signatures](Type_Signature) - 
 
 
 Testing
