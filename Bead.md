@@ -1,4 +1,10 @@
-A program is made of connected beads. 
+Programs are composed of connected beads. A bead can be either: 
+* A [Brick](Brick)
+* An [Atom](Atom)
+* A [Binder](Binders)
+
+All beads have [Type Signatures](Type Signature) - 
+
 
 Testing
 Testing Individual Beads
