@@ -1,0 +1,1 @@
+A connect is a [bead](Bead) that connects two beads to each other as child beads. Connects have [signatures](Signatures), which are inferred from their child beads. A connect that is unable to resolve its own signature shows an error alert. 
